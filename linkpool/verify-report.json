@@ -6,15 +6,15 @@
    {
     "provider": "mocha",
     "ok": false,
-    "reason": "HTTP 403",
-    "checked_at": 1796781083.5384593,
+    "reason": "<urlopen error [Errno -2] Name or service not known>",
+    "checked_at": 1796828044.931278,
     "unknown_provider": false
    },
    {
     "provider": "viking",
     "ok": false,
     "reason": "HTTP 403",
-    "checked_at": 1796781084.3605523,
+    "checked_at": 1796828045.4576468,
     "unknown_provider": false
    }
   ],
