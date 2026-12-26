@@ -2,7 +2,7 @@
  "titleId": "PPSA38500",
  "title": "Grand Theft Auto VI",
  "bytes": 216513692961,
- "generated": "2026-12-26T10:00:07Z",
+ "generated": "2026-12-26T16:25:42Z",
  "links": [
   {
    "provider": "mocha",
@@ -10,8 +10,8 @@
    "bytes": 216513692961,
    "expires": 1795820650,
    "ok": false,
-   "checked_at": 1798279206.3683107,
-   "dead_at": 1798279206.3683107,
+   "checked_at": 1798302341.7710214,
+   "dead_at": 1798302341.7710214,
    "dead_reason": "<urlopen error [Errno -2] Name or service not known>"
   },
   {
@@ -20,8 +20,8 @@
    "bytes": 221028009318,
    "expires": 1795914494,
    "ok": false,
-   "checked_at": 1798279207.0227027,
-   "dead_at": 1798279207.0227027,
+   "checked_at": 1798302342.1378794,
+   "dead_at": 1798302342.1378794,
    "dead_reason": "HTTP 403"
   }
  ]
